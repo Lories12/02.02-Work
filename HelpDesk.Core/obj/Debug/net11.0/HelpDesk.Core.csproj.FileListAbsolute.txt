@@ -1,0 +1,12 @@
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\bin\Debug\net11.0\HelpDesk.Core.deps.json
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\bin\Debug\net11.0\HelpDesk.Core.dll
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\bin\Debug\net11.0\HelpDesk.Core.pdb
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\HelpDesk.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\HelpDesk.Core.AssemblyInfoInputs.cache
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\HelpDesk.Core.AssemblyInfo.cs
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\HelpDesk.Core.csproj.CoreCompileInputs.cache
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\HelpDesk.Core.dll
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\refint\HelpDesk.Core.dll
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\HelpDesk.Core.pdb
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\ref\HelpDesk.Core.dll
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\HelpDesk.3722E738.Up2Date

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "doMNOzozhsc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\УП01\\Приложение\\App02\\HelpDesk.Data\\HelpDesk.Data.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Lorie\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

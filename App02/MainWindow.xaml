@@ -1,0 +1,108 @@
+﻿<Window x:Class="App02.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:App02"
+        mc:Ignorable="d"
+        Title="Учёт заявок на ремонт" Width="1000" Height="600" WindowStartupLocation="CenterScreen">
+    <TabControl Margin="8">
+        <TabItem Header="Заявки">
+            <DockPanel>
+                <WrapPanel DockPanel.Dock="Top">
+                    <Label Content="Статус"/>
+                    <ComboBox x:Name="StatusFilter"/>
+                    <Label Content="Приоритет"/>
+                    <ComboBox x:Name="PriorityFilter"/>
+                    <Label Content="Исполнитель"/>
+                    <ComboBox x:Name="AssigneeFilter" DisplayMemberPath="FullName"/>
+                    <Label Content="С"/>
+                    <DatePicker x:Name="DateFrom"/>
+                    <Label Content="по"/>
+                    <DatePicker x:Name="DateTo"/>
+                    <Button x:Name="ApplyFilterButton" Content="Применить"/>
+                    <Button x:Name="ResetFilterButton" Content="Сбросить"/>
+                </WrapPanel>
+                <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal">
+                    <Button x:Name="CreateButton" Content="Создать заявку"/>
+                    <Button x:Name="EditButton" Content="Изменить"/>
+                    <Button x:Name="StatusButton" Content="Сменить статус"/>
+                </StackPanel>
+                <DataGrid x:Name="TicketsGrid">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="№" Binding="{Binding Id}"/>
+                        <DataGridTextColumn Header="Заголовок" Binding="{Binding Title}" Width="*"/>
+                        <DataGridTextColumn Header="Приоритет" Binding="{Binding Priority}"/>
+                        <DataGridTextColumn Header="Статус" Binding="{Binding Status}"/>
+                        <DataGridTextColumn Header="Создана" Binding="{Binding CreatedAt, StringFormat=dd.MM.yyyy HH:mm}"/>
+                        <DataGridTextColumn Header="Срок SLA" Binding="{Binding Deadline, StringFormat=dd.MM.yyyy HH:mm}"/>
+                        <DataGridTextColumn Header="Исполнитель" Binding="{Binding AssigneeName}"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </DockPanel>
+        </TabItem>
+        <TabItem Header="Сотрудники">
+            <DockPanel>
+                <WrapPanel DockPanel.Dock="Bottom">
+                    <Label Content="ФИО"/>
+                    <TextBox x:Name="EmployeeNameBox" Width="220"/>
+                    <Label Content="Должность"/>
+                    <ComboBox x:Name="RoleBox" DisplayMemberPath="Name"/>
+                    <Label Content="Подразделение"/>
+                    <ComboBox x:Name="EmployeeSubdivisionBox" DisplayMemberPath="Name"/>
+                    <Button x:Name="AddEmployeeButton" Content="Добавить"/>
+                    <Button x:Name="DeleteEmployeeButton" Content="Удалить"/>
+                </WrapPanel>
+                <DataGrid x:Name="EmployeesGrid">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="ФИО" Binding="{Binding FullName}" Width="*"/>
+                        <DataGridTextColumn Header="Должность" Binding="{Binding Role}" Width="*"/>
+                        <DataGridTextColumn Header="Подразделение" Binding="{Binding Subdivision}" Width="*"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </DockPanel>
+        </TabItem>
+        <TabItem Header="Оборудование">
+            <DockPanel>
+                <WrapPanel DockPanel.Dock="Bottom">
+                    <Label Content="Инв. номер"/>
+                    <TextBox x:Name="InventoryBox" Width="100"/>
+                    <Label Content="Наименование"/>
+                    <TextBox x:Name="EquipmentNameBox" Width="220"/>
+                    <Label Content="Подразделение"/>
+                    <ComboBox x:Name="EquipmentSubdivisionBox" DisplayMemberPath="Name"/>
+                    <Button x:Name="AddEquipmentButton" Content="Добавить"/>
+                    <Button x:Name="DeleteEquipmentButton" Content="Удалить"/>
+                </WrapPanel>
+                <DataGrid x:Name="EquipmentGrid">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Инв. номер" Binding="{Binding InventoryNumber}"/>
+                        <DataGridTextColumn Header="Наименование" Binding="{Binding Name}" Width="*"/>
+                        <DataGridTextColumn Header="Подразделение" Binding="{Binding Subdivision}" Width="*"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </DockPanel>
+        </TabItem>
+        <TabItem Header="Отчёты">
+            <StackPanel Margin="8">
+                <Button x:Name="ReportButton" Content="Сформировать" HorizontalAlignment="Left"/>
+                <TextBlock x:Name="AverageTimeText" Margin="4" Text="Среднее время решения: нет данных"/>
+                <TextBlock Margin="4" Text="Заявки по статусам" FontWeight="Bold"/>
+                <DataGrid x:Name="StatsGrid" Height="160">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Статус" Binding="{Binding Key}" Width="*"/>
+                        <DataGridTextColumn Header="Количество" Binding="{Binding Value}" Width="*"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+                <TextBlock Margin="4" Text="Просроченные заявки" FontWeight="Bold"/>
+                <DataGrid x:Name="OverdueGrid" Height="220">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="№" Binding="{Binding Id}"/>
+                        <DataGridTextColumn Header="Заголовок" Binding="{Binding Title}" Width="*"/>
+                        <DataGridTextColumn Header="Приоритет" Binding="{Binding Priority}"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </StackPanel>
+        </TabItem>
+    </TabControl>
+</Window>
