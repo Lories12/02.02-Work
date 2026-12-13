@@ -14,6 +14,16 @@
             "related": ".xml"
           }
         }
+      },
+      "HelpDesk.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "compile": {
+          "bin/placeholder/HelpDesk.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/HelpDesk.Core.dll": {}
+        }
       }
     }
   },
@@ -32,10 +42,16 @@
         "npgsql.nuspec",
         "postgresql.png"
       ]
+    },
+    "HelpDesk.Core/1.0.0": {
+      "type": "project",
+      "path": "../HelpDesk.Core/HelpDesk.Core.csproj",
+      "msbuildProject": "../HelpDesk.Core/HelpDesk.Core.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net11.0": [
+      "HelpDesk.Core >= 1.0.0",
       "Npgsql >= 11.0.0"
     ]
   },
@@ -66,7 +82,11 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\Lorie\\OneDrive\\Desktop\\УП01\\Приложение\\App02\\HelpDesk.Core\\HelpDesk.Core.csproj": {
+              "projectPath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\УП01\\Приложение\\App02\\HelpDesk.Core\\HelpDesk.Core.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

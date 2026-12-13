@@ -8,8 +8,8 @@
     ".NETCoreApp,Version=v11.0": {
       "HelpDesk.Data/1.0.0": {
         "dependencies": {
-          "Npgsql": "11.0.0",
-          "HelpDesk.Core": "1.0.0.0"
+          "HelpDesk.Core": "1.0.0",
+          "Npgsql": "11.0.0"
         },
         "runtime": {
           "HelpDesk.Data.dll": {}
@@ -24,7 +24,7 @@
           }
         }
       },
-      "HelpDesk.Core/1.0.0.0": {
+      "HelpDesk.Core/1.0.0": {
         "runtime": {
           "HelpDesk.Core.dll": {
             "assemblyVersion": "1.0.0.0",
@@ -47,8 +47,8 @@
       "path": "npgsql/11.0.0",
       "hashPath": "npgsql.11.0.0.nupkg.sha512"
     },
-    "HelpDesk.Core/1.0.0.0": {
-      "type": "reference",
+    "HelpDesk.Core/1.0.0": {
+      "type": "project",
       "serviceable": false,
       "sha512": ""
     }

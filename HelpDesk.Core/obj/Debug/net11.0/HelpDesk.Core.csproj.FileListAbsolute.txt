@@ -10,3 +10,4 @@ C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\
 C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\HelpDesk.Core.pdb
 C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\ref\HelpDesk.Core.dll
 C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\HelpDesk.3722E738.Up2Date
+C:\Users\Lorie\OneDrive\Desktop\УП01\Приложение\App02\HelpDesk.Core\obj\Debug\net11.0\HelpDesk.Core.sourcelink.json
