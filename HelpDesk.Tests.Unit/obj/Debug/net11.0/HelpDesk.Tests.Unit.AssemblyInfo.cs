@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HelpDesk.Tests.Unit")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+484a492779df837ca085b0fbc7f4b08c08ab59a3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a607a2d1666a25b29834bcbd08372065dc901163")]
 [assembly: System.Reflection.AssemblyProductAttribute("HelpDesk.Tests.Unit")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HelpDesk.Tests.Unit")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

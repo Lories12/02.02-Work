@@ -53,6 +53,9 @@ namespace HelpDesk.Core
         public async Task UpdateTicketAsync(Ticket ticket)
         {
             Validate(ticket);
+            var existing = await GetAsync(ticket.Id);
+            if (existing.Status is Status.Closed or Status.Cancelled)
+                throw new DomainException("Нельзя изменить завершённую заявку");
             await tickets.UpdateAsync(ticket);
         }
 

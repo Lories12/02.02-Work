@@ -1,0 +1,27 @@
+﻿<Window x:Class="App02.TicketWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:App02"
+        mc:Ignorable="d"
+        Title="Заявка" Width="520" SizeToContent="Height" WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="12">
+        <Label Content="Автор"/>
+        <ComboBox x:Name="AuthorBox" DisplayMemberPath="FullName"/>
+        <Label Content="Оборудование"/>
+        <ComboBox x:Name="EquipmentBox" DisplayMemberPath="Name"/>
+        <Label Content="Заголовок (до 200 символов)"/>
+        <TextBox x:Name="TitleBox" MaxLength="200"/>
+        <Label Content="Описание (до 2000 символов)"/>
+        <TextBox x:Name="DescriptionBox" Height="100" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"/>
+        <Label Content="Приоритет"/>
+        <ComboBox x:Name="PriorityBox"/>
+        <Label Content="Исполнитель (необязательно)"/>
+        <ComboBox x:Name="ExecutorBox" DisplayMemberPath="FullName"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button x:Name="SaveButton" Content="Сохранить" IsDefault="True"/>
+            <Button Content="Отмена" IsCancel="True"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

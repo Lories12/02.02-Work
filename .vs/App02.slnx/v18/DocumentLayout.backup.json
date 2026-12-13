@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7C5249E1-D26E-1F1C-EA43-EA901C8728B2}|App02\\App02.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u0443\u043F01\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\app02\\app02\\ticketwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7C5249E1-D26E-1F1C-EA43-EA901C8728B2}|App02\\App02.csproj|solutionrelative:app02\\ticketwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A812313F-DC2E-BA2B-308C-DA154D1FDCDB}|HelpDesk.Core\\HelpDesk.Core.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u0443\u043F01\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\app02\\helpdesk.core\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A812313F-DC2E-BA2B-308C-DA154D1FDCDB}|HelpDesk.Core\\HelpDesk.Core.csproj|solutionrelative:helpdesk.core\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -63,10 +67,6 @@
       "RelativeMoniker": "D:0:0:{7C5249E1-D26E-1F1C-EA43-EA901C8728B2}|App02\\App02.csproj|solutionrelative:app02\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C5249E1-D26E-1F1C-EA43-EA901C8728B2}|App02\\App02.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u0443\u043F01\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\app02\\app02\\ticketwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{7C5249E1-D26E-1F1C-EA43-EA901C8728B2}|App02\\App02.csproj|solutionrelative:app02\\ticketwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7C5249E1-D26E-1F1C-EA43-EA901C8728B2}|App02\\App02.csproj|c:\\users\\lorie\\onedrive\\desktop\\\u0443\u043F01\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\app02\\app02\\models\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C5249E1-D26E-1F1C-EA43-EA901C8728B2}|App02\\App02.csproj|solutionrelative:app02\\models\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -82,17 +82,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 15,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Fakes.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Tests.Unit\\Fakes.cs",
               "RelativeDocumentMoniker": "HelpDesk.Tests.Unit\\Fakes.cs",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Tests.Unit\\Fakes.cs",
               "RelativeToolTip": "HelpDesk.Tests.Unit\\Fakes.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAEBTwCQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T16:51:29.522Z",
               "EditorCaption": "",
@@ -100,7 +100,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "StatusTransitionValidatorTests.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Tests.Unit\\StatusTransitionValidatorTests.cs",
               "RelativeDocumentMoniker": "HelpDesk.Tests.Unit\\StatusTransitionValidatorTests.cs",
@@ -109,12 +109,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T16:51:02.402Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "SlaCalculatorTests.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Tests.Unit\\SlaCalculatorTests.cs",
               "RelativeDocumentMoniker": "HelpDesk.Tests.Unit\\SlaCalculatorTests.cs",
@@ -123,18 +122,31 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T16:50:18.493Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Services.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Core\\Services.cs",
+              "RelativeDocumentMoniker": "HelpDesk.Core\\Services.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Core\\Services.cs",
+              "RelativeToolTip": "HelpDesk.Core\\Services.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAIA6wAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T12:30:41.955Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "TicketServiceTests.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Tests.Unit\\TicketServiceTests.cs",
               "RelativeDocumentMoniker": "HelpDesk.Tests.Unit\\TicketServiceTests.cs",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Tests.Unit\\TicketServiceTests.cs",
               "RelativeToolTip": "HelpDesk.Tests.Unit\\TicketServiceTests.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAIwF0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAC8AAAAAAAAAAIBJwGsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T16:49:23.355Z",
               "EditorCaption": "",
@@ -142,7 +154,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "HelpDesk.Tests.Unit",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Tests.Unit\\HelpDesk.Tests.Unit.csproj",
               "RelativeDocumentMoniker": "HelpDesk.Tests.Unit\\HelpDesk.Tests.Unit.csproj",
@@ -151,18 +163,17 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-13T16:48:16.031Z",
-              "EditorCaption": "",
               "OwnerCaption": "HelpDesk.Tests.Unit"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "App02\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\MainWindow.xaml.cs",
               "RelativeToolTip": "App02\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAIBJwKIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T12:03:06.911Z",
               "EditorCaption": "",
@@ -170,47 +181,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "TicketWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\TicketWindow.xaml.cs",
               "RelativeDocumentMoniker": "App02\\TicketWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\TicketWindow.xaml.cs",
               "RelativeToolTip": "App02\\TicketWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAABQwDAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T12:48:35.177Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Repositories.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Data\\Repositories.cs",
-              "RelativeDocumentMoniker": "HelpDesk.Data\\Repositories.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Data\\Repositories.cs",
-              "RelativeToolTip": "HelpDesk.Data\\Repositories.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T12:30:59.441Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Services.cs",
-              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Core\\Services.cs",
-              "RelativeDocumentMoniker": "HelpDesk.Core\\Services.cs",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Core\\Services.cs",
-              "RelativeToolTip": "HelpDesk.Core\\Services.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T12:30:41.955Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
+              "Title": "Repositories.cs",
+              "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Data\\Repositories.cs",
+              "RelativeDocumentMoniker": "HelpDesk.Data\\Repositories.cs",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Data\\Repositories.cs",
+              "RelativeToolTip": "HelpDesk.Data\\Repositories.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAABQwIcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T12:30:59.441Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "StatusWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\StatusWindow.xaml.cs",
               "RelativeDocumentMoniker": "App02\\StatusWindow.xaml.cs",
@@ -223,20 +222,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "CommentRepository.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\CommentRepository.cs",
               "RelativeDocumentMoniker": "App02\\CommentRepository.cs",
               "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\CommentRepository.cs",
               "RelativeToolTip": "App02\\CommentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABMAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAEBTwAkAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T12:49:34.28Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "App02",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\App02.csproj",
               "RelativeDocumentMoniker": "App02\\App02.csproj",
@@ -245,12 +245,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAABBwCAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-13T12:52:26.115Z",
-              "EditorCaption": "",
               "OwnerCaption": "App02"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Models.cs",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\HelpDesk.Core\\Models.cs",
               "RelativeDocumentMoniker": "HelpDesk.Core\\Models.cs",
@@ -263,7 +262,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "StatusWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\StatusWindow.xaml",
               "RelativeDocumentMoniker": "App02\\StatusWindow.xaml",
@@ -275,7 +274,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\App.xaml",
               "RelativeDocumentMoniker": "App02\\App.xaml",
@@ -287,14 +286,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 0,
               "Title": "TicketWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\TicketWindow.xaml",
               "RelativeDocumentMoniker": "App02\\TicketWindow.xaml",
-              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\TicketWindow.xaml",
-              "RelativeToolTip": "App02\\TicketWindow.xaml",
+              "ToolTip": "C:\\Users\\Lorie\\OneDrive\\Desktop\\\u0423\u041F01\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435\\App02\\App02\\TicketWindow.xaml*",
+              "RelativeToolTip": "App02\\TicketWindow.xaml*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-13T12:20:16.693Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {

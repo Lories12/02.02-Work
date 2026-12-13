@@ -127,6 +127,11 @@ namespace HelpDesk.Data
         FROM equipment q JOIN subdivisions s ON s.id=q.subdivision_id WHERE NOT q.is_deleted ORDER BY q.name")
             .ListAsync(r => new Equipment(r.GetInt32(0), r.GetString(1), r.GetString(2), r.GetInt32(3), r.GetString(4)));
 
+        public async Task<Equipment?> GetByIdAsync(int id) => (await db.Cmd(@"SELECT q.id, q.inventory_number, q.name, q.subdivision_id, s.name
+        FROM equipment q JOIN subdivisions s ON s.id=q.subdivision_id WHERE q.id=$1", id)
+            .ListAsync(r => new Equipment(r.GetInt32(0), r.GetString(1), r.GetString(2), r.GetInt32(3), r.GetString(4))))
+            .FirstOrDefault();
+
         public Task AddAsync(Equipment q) => db.Cmd("INSERT INTO equipment (inventory_number, name, subdivision_id) VALUES ($1,$2,$3)",
             q.InventoryNumber, q.Name, q.SubdivisionId).RunAsync();
 

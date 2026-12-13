@@ -19,6 +19,20 @@
         <ComboBox x:Name="PriorityBox"/>
         <Label Content="Исполнитель (необязательно)"/>
         <ComboBox x:Name="ExecutorBox" DisplayMemberPath="FullName"/>
+        <StackPanel x:Name="CommentsPanel">
+            <Label Content="Комментарии"/>
+            <ListBox x:Name="CommentsList" Height="120" ScrollViewer.VerticalScrollBarVisibility="Auto">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Margin="2">
+                            <TextBlock Text="{Binding AuthorName}" FontWeight="Bold"/>
+                            <TextBlock Text="{Binding CreatedAt, StringFormat=dd.MM.yyyy HH:mm}" Foreground="Gray"/>
+                            <TextBlock Text="{Binding Body}" TextWrapping="Wrap"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </StackPanel>
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
             <Button x:Name="SaveButton" Content="Сохранить" IsDefault="True"/>
             <Button Content="Отмена" IsCancel="True"/>

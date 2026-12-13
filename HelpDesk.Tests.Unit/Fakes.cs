@@ -6,11 +6,12 @@ public class FakeTicketRepository : ITicketRepository
 {
     public List<Ticket> Storage { get; } = new();
     public List<StatusHistory> History { get; } = new();
+    public int UpdateCount { get; private set; }
 
     public Task<Ticket?> GetByIdAsync(int id) => Task.FromResult(Storage.FirstOrDefault(t => t.Id == id));
     public Task<List<Ticket>> GetAllAsync() => Task.FromResult(Storage.ToList());
     public Task<int> CreateAsync(Ticket t) { t.Id = Storage.Count + 1; Storage.Add(t); return Task.FromResult(t.Id); }
-    public Task UpdateAsync(Ticket t) => Task.CompletedTask;
+    public Task UpdateAsync(Ticket t) { UpdateCount++; return Task.CompletedTask; }
     public Task ChangeStatusAsync(StatusHistory h)
     {
         History.Add(h);

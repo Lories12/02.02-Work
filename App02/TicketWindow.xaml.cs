@@ -8,9 +8,12 @@ namespace App02
     /// </summary>
     public partial class TicketWindow : Window
     {
-        public TicketWindow(TicketService service, List<Employee> employees, List<Equipment> equipment, Ticket? ticket)
+        public TicketWindow(TicketService service, List<Employee> employees, List<Equipment> equipment, Ticket? ticket,
+            List<TicketComment> comments)
         {
             InitializeComponent();
+            CommentsList.ItemsSource = comments;
+            CommentsPanel.Visibility = ticket is null ? Visibility.Collapsed : Visibility.Visible;
             AuthorBox.ItemsSource = employees;
             EquipmentBox.ItemsSource = equipment;
             PriorityBox.ItemsSource = Enum.GetValues<Priority>();

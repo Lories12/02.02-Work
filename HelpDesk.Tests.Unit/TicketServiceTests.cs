@@ -33,6 +33,20 @@ public class TicketServiceTests
         Assert.Single(_repo.Storage);
     }
 
+    [Theory]
+    [InlineData(Status.Closed)]
+    [InlineData(Status.Cancelled)]
+    public async Task UpdateTicket_TerminalTicket_ThrowsDomainException(Status status)
+    {
+        _repo.Storage.Add(new Ticket { Id = 1, Status = status });
+        var sut = new TicketService(_repo);
+
+        var ex = await Assert.ThrowsAsync<DomainException>(() => sut.UpdateTicketAsync(new Ticket { Id = 1, Title = "Изменение" }));
+
+        Assert.Contains("завершённую заявку", ex.Message);
+        Assert.Equal(0, _repo.UpdateCount);
+    }
+
     [Fact]
     public async Task ChangeStatus_ClosedToNew_ThrowsDomainException()
     {

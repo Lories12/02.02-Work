@@ -36,9 +36,17 @@ namespace App02
             StatusFilter.ItemsSource = new object[] { "Все" }.Concat(Enum.GetValues<Status>().Cast<object>()).ToList();
             PriorityFilter.ItemsSource = new object[] { "Все" }.Concat(Enum.GetValues<Priority>().Cast<object>()).ToList();
             StatusFilter.SelectedIndex = PriorityFilter.SelectedIndex = 0;
+            EditButton.IsEnabled = false;
 
             Loaded += async (_, _) => await Run(LoadAsync);
-            ApplyFilterButton.Click += (_, _) => ApplyFilter();
+            TicketsGrid.SelectionChanged += (_, _) =>
+                EditButton.IsEnabled = TicketsGrid.SelectedItem is Ticket selected &&
+                    selected.Status is not Status.Closed and not Status.Cancelled;
+            ApplyFilterButton.Click += async (_, _) => await Run(() =>
+            {
+                ApplyFilter();
+                return Task.CompletedTask;
+            });
             ResetFilterButton.Click += (_, _) =>
             {
                 StatusFilter.SelectedIndex = PriorityFilter.SelectedIndex = AssigneeFilter.SelectedIndex = 0;
@@ -86,12 +94,14 @@ namespace App02
 
         private async Task LoadAsync()
         {
+            var selectedAssigneeId = (AssigneeFilter.SelectedItem as Employee)?.Id;
             _all = await _tickets.GetAllAsync();
             var employees = await _employees.GetAllAsync();
             EmployeesGrid.ItemsSource = employees;
             EquipmentGrid.ItemsSource = await _equipment.GetAllAsync();
             AssigneeFilter.ItemsSource = employees.Prepend(new Employee(0, "Все", 0, 0)).ToList();
-            AssigneeFilter.SelectedIndex = 0;
+            AssigneeFilter.SelectedItem = employees.FirstOrDefault(e => e.Id == selectedAssigneeId) ??
+                (Employee)AssigneeFilter.Items[0];
             RoleBox.ItemsSource = await _employees.GetRolesAsync();
             EmployeeSubdivisionBox.ItemsSource = EquipmentSubdivisionBox.ItemsSource = await _employees.GetSubdivisionsAsync();
             ApplyFilter();
@@ -99,6 +109,9 @@ namespace App02
 
         private void ApplyFilter()
         {
+            if (DateFrom.SelectedDate is { } fromDate && DateTo.SelectedDate is { } toDate && fromDate.Date > toDate.Date)
+                throw new DomainException("Дата «С» не может быть позже даты «по»");
+
             IEnumerable<Ticket> q = _all;
             if (StatusFilter.SelectedItem is Status s) q = q.Where(t => t.Status == s);
             if (PriorityFilter.SelectedItem is Priority p) q = q.Where(t => t.Priority == p);
@@ -112,7 +125,13 @@ namespace App02
 
         private async Task OpenTicketAsync(Ticket? ticket)
         {
-            var window = new TicketWindow(_service, await _employees.GetAllAsync(), await _equipment.GetAllAsync(), ticket) { Owner = this };
+            var equipment = await _equipment.GetAllAsync();
+            if (ticket is not null && equipment.All(q => q.Id != ticket.EquipmentId) &&
+                await _equipment.GetByIdAsync(ticket.EquipmentId) is { } deletedEquipment)
+                equipment.Add(deletedEquipment);
+
+            var comments = ticket is null ? new List<TicketComment>() : await _comments.GetByTicketAsync(ticket.Id);
+            var window = new TicketWindow(_service, await _employees.GetAllAsync(), equipment, ticket, comments) { Owner = this };
             if (window.ShowDialog() == true) await LoadAsync();
         }
 
